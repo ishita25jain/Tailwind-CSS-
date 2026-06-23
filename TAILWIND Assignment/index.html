@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <nav class="bg-pink-600 text-white p-4">
+        <div class="max-w-6xl mx-auto flex justify-between">
+            <h1 class="text-2xl font-bold">
+                CAKE SHOP
+            </h1>
+    
+            <ul class="flex gap-6">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!--hero section-->
+    <section 
+    class="
+    bg-[url('cake.jpg')]
+    bg-cover
+    bg-center
+    h-screen
+    ">
+
+        <div class="bg-black/50 h-full flex flex-col justify-center items-center text-white">
+
+        <h2 class="text-5xl font-bold mb-6">
+            Have the best cakes near you 
+        </h2>
+    
+        <p class="text-white-600 mb-8">
+            25% off on your first order
+        </p>
+    
+        <button class="bg-pink-600 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+            ORDER NOW!!!!
+        </button>
+    </section>
+
+    <!--features section-->
+    <section class="max-w-6xl mx-auto py-16 px-6">
+
+        <h2 class="text-3xl font-bold text-center mb-10">
+            Features
+        </h2>
+    
+        <div class="grid md:grid-cols-3 gap-6">
+    
+            <div class="bg-white shadow-lg p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-3">
+                    Sugar free and healthy!
+                </h3>
+    
+                <p>
+                    Made in an hygenic environment
+                </p>
+            </div>
+    
+            <div class="bg-white shadow-lg p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-3">
+                    Home delivery service available
+                </h3>
+    
+                <p>
+                    Complementary pastry on order abour Rs.1000
+                </p>
+            </div>
+    
+            <div class="bg-white shadow-lg p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-3">
+                    One free drink on saturdays between 3pm to 5pm
+                </h3>
+    
+                <p>
+                    Booking for events also available
+                </p>
+            </div>
+    
+        </div>
+    </section>
+    
+</body>
+</html>
